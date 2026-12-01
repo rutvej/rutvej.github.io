@@ -3,83 +3,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rutvej Waghela — Senior Software Engineer</title>
-    <meta name="description" content="Portfolio of Rutvej Waghela — Senior Software Engineer specializing in backend architecture, distributed systems, cloud infrastructure, and production AI engineering.">
-    
+    <title>Rutvej Waghela — Senior Software Engineer | Backend, Cloud &amp; AI Systems</title>
+    <link rel="canonical" href="https://rutvejwaghela.com/">
+
+    <meta name="description" content="Rutvej Waghela — Senior Software Engineer specializing in backend architecture, distributed systems, cloud infrastructure, and open-source AI tooling like DAA (Debugging Autonomous Agent).">
+    <meta name="keywords" content="Rutvej Waghela, Senior Software Engineer, Backend Architecture, Distributed Systems, AI Engineering, DAA, Debugging Autonomous Agent, Python, Go, Cloud">
+    <meta name="author" content="Rutvej Waghela">
+
     <!-- Open Graph -->
     <meta property="og:title" content="Rutvej Waghela — Senior Software Engineer">
-    <meta property="og:description" content="Senior Software Engineer specializing in backend architecture, distributed systems, and production AI engineering.">
+    <meta property="og:description" content="Backend architecture, distributed systems, cloud infrastructure, and creator of DAA (Debugging Autonomous Agent).">
     <meta property="og:type" content="website">
-    
+    <meta property="og:url" content="https://rutvejwaghela.com/">
+    <meta property="og:site_name" content="Rutvej Waghela">
+
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Rutvej Waghela — Senior Software Engineer">
-    <meta name="twitter:description" content="Senior Software Engineer specializing in backend architecture, distributed systems, and production AI engineering.">
-    
-    <!-- Google Fonts 2026 Typography -->
+    <meta name="twitter:description" content="Backend architecture, distributed systems, and creator of DAA (Debugging Autonomous Agent).">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Rutvej Waghela",
+      "url": "https://rutvejwaghela.com/",
+      "jobTitle": "Senior Software Engineer",
+      "sameAs": [
+        "https://github.com/rutvej",
+        "https://in.linkedin.com/in/rutvej-waghela-409244198",
+        "https://medium.com/@waghela.rutvej1",
+        "https://rutvejwaghela.com/DAA/"
+      ]
+    }
+    </script>
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-    
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/tokens.css">
-    <link rel="stylesheet" href="css/layout.css">
-    <link rel="stylesheet" href="css/components.css">
-    <link rel="stylesheet" href="css/pages.css">
-    <link rel="stylesheet" href="css/extra.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Background Canvas Container -->
-    <div id="ambient-canvas-wrapper" style="position:fixed;top:0;left:0;width:100vw;height:100vh;pointer-events:none;z-index:0;overflow:hidden;">
-        <canvas id="ambient-canvas" style="width:100%;height:100%;display:block;"></canvas>
-    </div>
-
-    <!-- Navigation -->
-    <nav class="nav" id="main-nav">
-        <div class="container nav-container">
-            <a href="#/" class="nav-logo">
-                <span class="nav-logo-dot"></span>
-                <span>rutvej.dev</span>
+    <header class="nav">
+        <div class="container nav-inner">
+            <a href="#top" class="nav-brand">
+                <span class="brand-dot"></span>
+                <span>rutvejwaghela.com</span>
             </a>
-            
-            <div class="nav-links" id="nav-links">
-                <a href="#/about" class="nav-link">About</a>
-                <a href="#/projects" class="nav-link">Projects</a>
-                <a href="#/blog" class="nav-link">Writing</a>
-                <a href="#/contact" class="nav-link">Contact</a>
-                <a href="./assets/resume.pdf" class="nav-resume-btn" target="_blank" rel="noopener">Resume ↗</a>
-            </div>
-            
-            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+
+            <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#stack" class="nav-link">Stack</a>
+                <a href="#writing" class="nav-link">Writing</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="https://rutvejwaghela.com/DAA/" class="nav-cta" target="_blank" rel="noopener">DAA ↗</a>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">☰</button>
         </div>
-    </nav>
-    
-    <!-- App Container -->
-    <main id="app" class="page active"></main>
-    
-    <!-- Footer -->
-    <footer class="footer" id="site-footer">
-        <div class="container footer-container">
-            <div class="footer-left">
-                <p>Designed & built by <span class="accent-text">Rutvej Waghela</span></p>
-            </div>
-            <div class="footer-right">
-                <span class="status-indicator">
-                    <span class="status-dot"></span> Available for engineering discussions
-                </span>
-            </div>
+    </header>
+
+    <main id="app"></main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span>© 2026 Rutvej Waghela · <a href="https://rutvejwaghela.com/" style="color: var(--text-secondary);">rutvejwaghela.com</a></span>
+            <span>Built with clean HTML, CSS &amp; JS · Hosted on GitHub Pages</span>
         </div>
     </footer>
-    
-    <!-- JS -->
+
     <script src="js/data.js"></script>
-    <script src="js/particles.js"></script>
-    <script src="js/animations.js"></script>
     <script src="js/app.js"></script>
     <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f38dc459999641128b8421bef09d6566"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
