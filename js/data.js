@@ -1,20 +1,15 @@
 // Portfolio Data — Rutvej Waghela
-// Edit this file to update all portfolio content
+// Single source of truth for profile website content
 
 const PORTFOLIO_DATA = {
   personal: {
     name: 'Rutvej Waghela',
-    displayName: 'Rutvej',
+    domain: 'rutvejwaghela.com',
     title: 'Senior Software Engineer',
-    tagline: 'Backend · Cloud · AI Systems',
-    subtitles: [
-      'Backend Engineer',
-      'Distributed Systems Builder',
-      'AI Systems Engineer',
-      'Cloud Infrastructure Architect',
-      'Open Source Builder'
-    ],
-    bio: `I'm a Senior Software Engineer with 6+ years of experience specializing in backend architecture, distributed systems, and production AI engineering. I build scalable backend services, event-driven pipelines, and open-source developer tooling with a focus on system resilience, performance, and clean design.`,
+    tagline: 'Backend Architecture · Distributed Systems · Production AI',
+    badge: 'Open to engineering & architecture discussions',
+    bio: `Senior Software Engineer with 6+ years of experience building scalable backend services, event-driven pipelines, and production AI tooling. Focused on system resilience, clean architecture, and autonomous developer infrastructure.`,
+    quote: `"The best systems are often invisible. They don't change what happens when everything works — they quietly step in only when something doesn't."`,
     email: 'waghela.rutvej1@gmail.com',
     location: 'India',
     socials: {
@@ -23,80 +18,91 @@ const PORTFOLIO_DATA = {
       blog: 'https://medium.com/@waghela.rutvej1',
       email: 'mailto:waghela.rutvej1@gmail.com'
     },
-    resumeUrl: './assets/resume.pdf',
-    stats: [
-      { number: '6+', label: 'Years Experience' },
-      { number: 'Backend', label: 'Core Architecture' },
-      { number: 'AI & Cloud', label: 'Production Systems' },
-      { number: 'Open Source', label: 'Tools & Systems' }
+    highlights: [
+      { value: '6+ yrs', label: 'Backend & Systems' },
+      { value: 'AI + Cloud', label: 'Production Tooling' },
+      { value: '55+ ★', label: 'Open Source (DAA)' },
+      { value: 'GCP & AWS', label: 'Cloud Architecture' }
     ]
   },
 
+  projects: [
+    {
+      name: 'DAA — Debugging Autonomous Agent',
+      badge: 'Featured · Open Source',
+      summary: 'Self-hosted, stateless AI SRE agent & GitHub Action that triages production errors, investigates root causes across commits, logs, and traces, and automatically opens pull requests with fixes.',
+      highlights: [
+        'Ingests Sentry, Datadog, Prometheus & CloudWatch webhooks or runs natively as a GitHub Action',
+        'SHA-256 error deduplication + ReAct agent with bounded tool-call safety',
+        'Supports Gemini, GPT-4o, Claude, and local Ollama models via zero-ops Docker'
+      ],
+      tech: ['Python', 'LangChain', 'Docker', 'GitHub Actions', 'FastAPI', 'Gemini / LLMs'],
+      githubUrl: 'https://github.com/rutvej/DAA',
+      liveUrl: 'https://rutvejwaghela.com/DAA/',
+      featured: true
+    },
+    {
+      name: 'DAA E2E Demo — Autonomous Redis OOM Fix',
+      badge: 'Reference Demo',
+      summary: 'End-to-end demonstration of DAA catching a live Redis out-of-memory production failure, tracing the root cause, and opening a verified fix PR automatically.',
+      highlights: [
+        'Reproduces realistic production load & memory exhaustion',
+        'Demonstrates webhook ingestion -> root-cause postmortem -> automated PR'
+      ],
+      tech: ['Python', 'Redis', 'Docker Compose', 'Webhooks'],
+      githubUrl: 'https://github.com/rutvej/daa_e2e_demo',
+      liveUrl: null,
+      featured: false
+    }
+  ],
+
   skills: [
     {
-      category: 'Languages',
-      items: ['Python', 'Go', 'JavaScript', 'SQL', 'PHP']
-    },
-    {
       category: 'Backend & APIs',
-      items: ['FastAPI', 'Django', 'Flask', 'Node.js', 'Laravel', 'REST APIs', 'Microservices', 'gRPC']
+      items: ['Python', 'Go', 'FastAPI', 'Django', 'Flask', 'Node.js', 'Laravel', 'gRPC', 'REST APIs']
     },
     {
-      category: 'AI Engineering',
-      items: ['LLMs', 'RAG', 'Vertex AI', 'Gemini', 'OpenAI', 'MCP', 'LanceDB', 'DuckDB', 'Embedding Models', 'Prompt Engineering', 'Agentic Workflows']
+      category: 'AI & Agentic Systems',
+      items: ['LLMs', 'RAG', 'Gemini', 'OpenAI', 'MCP', 'Agentic Workflows', 'LanceDB', 'DuckDB', 'Vertex AI']
     },
     {
       category: 'Messaging & Streaming',
       items: ['Kafka', 'RabbitMQ', 'Google Pub/Sub', 'AmazonMQ', 'Celery', 'Apache Airflow']
     },
     {
-      category: 'Databases & Storage',
-      items: ['PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'BigQuery', 'Looker Studio']
+      category: 'Cloud & Infrastructure',
+      items: ['GCP (Cloud Run, App Engine)', 'AWS (Lambda, ECS, Fargate, S3)', 'Docker', 'Terraform', 'GitHub Actions', 'GitLab CI/CD']
     },
     {
-      category: 'Cloud — GCP & AWS',
-      items: ['Cloud Run', 'App Engine', 'Vertex AI', 'Pub/Sub', 'Lambda', 'ECS', 'Fargate', 'Athena', 'Glue', 'S3']
+      category: 'Databases & Analytics',
+      items: ['PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'BigQuery', 'Athena', 'Glue']
     },
     {
-      category: 'Infrastructure & DevOps',
-      items: ['Docker', 'Terraform', 'GitHub Actions', 'GitLab CI/CD', 'Distributed Systems', 'Event-Driven Architecture']
+      category: 'Languages',
+      items: ['Python', 'Go', 'JavaScript', 'SQL', 'PHP']
     }
   ],
 
-  projects: [
-    {
-      name: 'DAA — Developer AI Assistant',
-      description: 'Serverless, stateless, event-driven platform that turns production errors into automated investigations. Error logs trigger AI root-cause analysis, which automatically generates GitHub PRs, postmortems, and potential fixes — with Docker-first, self-hosted deployment.',
-      tech: ['Python', 'Docker', 'GitHub API', 'LLMs', 'Event-Driven', 'Serverless'],
-      githubUrl: 'https://github.com/rutvej/daa',
-      liveUrl: null,
-      featured: true,
-      type: 'Open Source · Founder & Maintainer'
-    }
-  ],
-
-  education: [
-    {
-      degree: 'Bachelor of Science in Information Technology',
-      institution: 'University of Mumbai',
-      period: 'June 2016 – May 2019',
-      year: '2019',
-      cgpa: '7.6 / 10',
-      details: 'Computer Science & IT fundamentals'
-    }
-  ],
+  education: {
+    degree: 'B.Sc. in Information Technology',
+    institution: 'University of Mumbai',
+    period: '2016 – 2019',
+    cgpa: '7.6 / 10'
+  },
 
   blog: [
     {
       title: 'What a Sharing Rickshaw Driver Taught Me About Trust in UPI Payments',
       date: '2026-06-28',
-      excerpt: 'A thought experiment on offline-first payment verification inspired by a simple conversation. How would you build trust into the exception flow without changing the normal payment experience?',
+      readTime: 'Medium · Distributed Trust',
+      excerpt: 'A thought experiment on offline-first payment verification inspired by a simple conversation — building trust into exception flows without changing the normal payment experience.',
       url: 'https://medium.com/@waghela.rutvej1/what-a-sharing-rickshaw-driver-taught-me-about-trust-in-upi-payments-7a6ad2e98df8'
     },
     {
       title: 'JSON Packages to Go',
       date: '2022-03-09',
-      excerpt: 'JSON is a well known and preferred data format among API developers. Yet being a simple data format, it can be tricky to manipulate in Go. Here are two packages that make it easy.',
+      readTime: 'Medium · Go',
+      excerpt: 'JSON is the lingua franca of APIs, yet manipulating dynamic payloads in Go can be tricky. A practical look at two packages that make it ergonomic.',
       url: 'https://medium.com/@waghela.rutvej1/json-packages-to-go-e03c68f37993'
     }
   ]
